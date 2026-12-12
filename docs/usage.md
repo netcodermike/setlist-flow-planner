@@ -4,6 +4,8 @@
 
 Create a JSON array with `title`, `bpm`, and `key` (circle-of-fifths index, e.g. C=0, G=1, D=2). Run `dotnet run -- examples/songs.json`. The first input stays the opener.
 
+To reserve a closer, append `--closer "Exact song title"`. The closer must match one title exactly, including case, and must differ from the opener. The remaining tracks keep the same transition rules.
+
 ## Supported workflow
 
 1. Fixed opener and nearest-transition ordering.

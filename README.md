@@ -6,7 +6,7 @@ Order a setlist using tempo and tonal-distance costs, with fixed openers and a t
 
 ## What it does
 
-- Fixed opener and nearest-transition ordering
+- Fixed opener, optional fixed closer, and nearest-transition ordering
 - Tempo and circle-of-fifths transition costs
 - Readable sequence and validation
 
